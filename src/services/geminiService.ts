@@ -1,6 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 import type { FormData } from '../types';
 
+// FIX: Initialize the Gemini API client using process.env.API_KEY as per the guidelines.
 const ai = new GoogleGenAI({apiKey: process.env.API_KEY});
 
 /**
