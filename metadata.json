@@ -1,0 +1,5 @@
+{
+  "name": "RPP Ajaib",
+  "description": "An application to generate structured Deep Learning Plans (RPM) for all educational levels and subjects in Indonesia, utilizing AI to assist educators at SD Negeri Piyanggang 01.",
+  "requestFramePermissions": []
+}
